@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ECS Project Size Review</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>ECS Project Size Review</h1>
+
+    <p class="description">
+        Search projects by name/path, mark whether the files are still needed,
+        add owner or notes, and export the review as a CSV file.
+    </p>
+
+    <div class="controls">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search project name or path, e.g. Xinpei, LuCaP, ChIP-seq"
+        >
+        <button id="searchButton">Search</button>
+        <button id="resetButton">Reset</button>
+        <button id="exportButton">Export Review CSV</button>
+    </div>
+
+    <div class="summary">
+        <span id="visibleCount"></span>
+        <span id="reviewedCount"></span>
+    </div>
+
+    <table id="projectTable">
+        <thead>
+            <tr>
+                <th>Project Path</th>
+                <th>Total Objects</th>
+                <th>Total Size</th>
+                <th>Still Needed?</th>
+                <th>Owner / Notes</th>
+            </tr>
+        </thead>
+        <tbody id="projectTableBody"></tbody>
+    </table>
+
+    <script>
+        const projectData = __PROJECT_DATA__;
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

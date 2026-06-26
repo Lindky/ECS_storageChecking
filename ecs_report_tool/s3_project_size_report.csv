@@ -1,0 +1,3 @@
+Project_Path,Total_Objects,Total_Size
+"s3://hansengroup-ecsresgen/Public_Dataset_Hub/ChIP-seq/histone_modifications/20210308_LuCaP_histone_ChIP-seq_Xinpei/bam/","396","684.8 GiB"
+"s3://hansengroup-ecsresgen/Public_Dataset_Hub/ChIP-seq/histone_modifications/20210308_LuCaP_histone_ChIP-seq_Xinpei/fastq/","174","516.5 GiB"
